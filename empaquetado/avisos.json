@@ -1,0 +1,848 @@
+{
+ "componentes": [
+  {
+   "nombre": "Transcriptor Local y cargador de PyInstaller",
+   "version": "0.4a / 6.22.3",
+   "licencia": "código propio sin licencia asignada; GPL-2.0-or-later con excepción del cargador",
+   "archivos": [
+    "TranscriptorLocal.exe",
+    "MotorTranscripcion.exe"
+   ],
+   "avisos": [
+    "LICENCIAS/pyinstaller/COPYING.txt"
+   ],
+   "pendiente": "falta identificar al titular del código propio y la entidad que lo entrega."
+  },
+  {
+   "nombre": "Python",
+   "version": "3.14.3",
+   "licencia": "PSF-2.0 y las de su software incorporado",
+   "archivos": [
+    "_internal/python314.dll",
+    "_internal/python3.dll",
+    "_internal/_[a-z]*.pyd",
+    "_internal/select.pyd",
+    "_internal/pyexpat.pyd",
+    "_internal/unicodedata.pyd",
+    "_internal/base_library.zip"
+   ],
+   "avisos": [
+    "LICENCIAS/Python.txt",
+    "LICENCIAS/Python/software-incorporado.rst",
+    "LICENCIAS/Python/xz-COPYING.txt",
+    "LICENCIAS/Python/zlib-ng-LICENSE.md"
+   ]
+  },
+  {
+   "nombre": "OpenSSL",
+   "version": "3.0.18",
+   "licencia": "Apache-2.0",
+   "archivos": [
+    "_internal/libcrypto-3.dll",
+    "_internal/libssl-3.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/Python/OpenSSL-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "libffi",
+   "version": "3.4.4",
+   "licencia": "MIT",
+   "archivos": [
+    "_internal/libffi-8.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/Python/libffi-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "SQLite",
+   "version": "3.50.4",
+   "licencia": "dominio público",
+   "archivos": [
+    "_internal/sqlite3.dll"
+   ],
+   "avisos": [
+    "AVISOS_TERCEROS.md"
+   ]
+  },
+  {
+   "nombre": "Tcl/Tk y zlib",
+   "version": "8.6.15 / 1.3.1",
+   "licencia": "Tcl/Tk y Zlib",
+   "archivos": [
+    "_internal/tcl86t.dll",
+    "_internal/tk86t.dll",
+    "_internal/zlib1.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/Python/Tcl-license.terms.txt",
+    "LICENCIAS/Python/Tk-license.terms.txt",
+    "LICENCIAS/MinGW/zlib-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "Microsoft Visual C++ (copia de Python)",
+   "version": "14.42.34438.0",
+   "licencia": "términos de Microsoft, a través de la licencia de Python para Windows",
+   "archivos": [
+    "_internal/VCRUNTIME140.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/Python.txt",
+    "AVISOS_TERCEROS.md"
+   ]
+  },
+  {
+   "nombre": "Microsoft Visual C++ (copia de System32)",
+   "version": "14.52.37025.0",
+   "licencia": "términos de Microsoft",
+   "archivos": [
+    "_internal/msvcp140.dll",
+    "_internal/MSVCP140_1.dll",
+    "_internal/vcruntime140_1.dll"
+   ],
+   "avisos": [
+    "AVISOS_TERCEROS.md"
+   ],
+   "pendiente": "falta acreditar la licencia de Visual Studio que permite redistribuir esta copia, tomada de System32."
+  },
+  {
+   "nombre": "Microsoft Visual C++ (copia de NumPy)",
+   "version": "14.40.33810.0",
+   "licencia": "términos de Microsoft",
+   "archivos": [
+    "_internal/numpy.libs/msvcp140-*.dll"
+   ],
+   "avisos": [
+    "AVISOS_TERCEROS.md"
+   ],
+   "pendiente": "la rueda de NumPy no incluye los términos de Microsoft para esta copia."
+  },
+  {
+   "nombre": "PyAV",
+   "version": "18.1.1",
+   "licencia": "BSD-3-Clause",
+   "archivos": [
+    "_internal/av/*.pyd"
+   ],
+   "avisos": [
+    "LICENCIAS/av/LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "FFmpeg, con LAME 4.1.0 (bwlame) incorporado",
+   "version": "8.1.3",
+   "licencia": "LGPL-3.0-or-later según el binario; GPL por x264 y x265",
+   "archivos": [
+    "_internal/av.libs/avcodec-*.dll",
+    "_internal/av.libs/avdevice-*.dll",
+    "_internal/av.libs/avfilter-*.dll",
+    "_internal/av.libs/avformat-*.dll",
+    "_internal/av.libs/avutil-*.dll",
+    "_internal/av.libs/swresample-*.dll",
+    "_internal/av.libs/swscale-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/FFmpeg/LICENSE.md",
+    "LICENCIAS/FFmpeg/COPYING.LGPLv2.1.txt",
+    "LICENCIAS/FFmpeg/COPYING.LGPLv3.txt",
+    "LICENCIAS/FFmpeg/COPYING.GPLv3.txt",
+    "LICENCIAS/FFmpeg/pyav-ffmpeg-8.1.3-1.patch.txt",
+    "LICENCIAS/FUENTES.md",
+    "LICENCIAS/codecs/AMF-LICENSE.txt",
+    "LICENCIAS/codecs/nv-codec-headers.txt"
+   ],
+   "pendiente": "GPL: impide combinarlo con las bibliotecas propietarias si se entrega a terceros. Ver informe 06. Las fuentes de bwlame 4.1.0 no están disponibles en la dirección de la receta."
+  },
+  {
+   "nombre": "x264",
+   "version": "165, b35605a",
+   "licencia": "GPL-2.0-or-later",
+   "archivos": [
+    "_internal/av.libs/libx264-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/x264-COPYING.txt",
+    "LICENCIAS/GPL-2.0.txt",
+    "LICENCIAS/GPL-3.0.txt",
+    "LICENCIAS/FUENTES.md"
+   ],
+   "pendiente": "GPL: impide combinarlo con las bibliotecas propietarias si se entrega a terceros. Ver informe 06."
+  },
+  {
+   "nombre": "x265",
+   "version": "4.3+1-e9b8812",
+   "licencia": "GPL-2.0-or-later",
+   "archivos": [
+    "_internal/av.libs/libx265-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/x265-COPYING.txt",
+    "LICENCIAS/GPL-2.0.txt",
+    "LICENCIAS/GPL-3.0.txt",
+    "LICENCIAS/FUENTES.md"
+   ],
+   "pendiente": "GPL: impide combinarlo con las bibliotecas propietarias si se entrega a terceros. Ver informe 06."
+  },
+  {
+   "nombre": "Opus",
+   "version": "1.6.1",
+   "licencia": "BSD-3-Clause",
+   "archivos": [
+    "_internal/av.libs/libopus-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/opus-COPYING.txt"
+   ]
+  },
+  {
+   "nombre": "libvpx",
+   "version": "1.17.0",
+   "licencia": "BSD-3-Clause y concesión de patentes",
+   "archivos": [
+    "_internal/av.libs/libvpx-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/libvpx-LICENSE.txt",
+    "LICENCIAS/codecs/libvpx-PATENTS.txt"
+   ]
+  },
+  {
+   "nombre": "libwebp",
+   "version": "1.6.0",
+   "licencia": "BSD-3-Clause y concesión de patentes",
+   "archivos": [
+    "_internal/av.libs/libwebp-*.dll",
+    "_internal/av.libs/libwebpmux-*.dll",
+    "_internal/av.libs/libsharpyuv-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/libwebp-COPYING.txt",
+    "LICENCIAS/codecs/libwebp-PATENTS.txt"
+   ]
+  },
+  {
+   "nombre": "libvmaf",
+   "version": "3.2.1",
+   "licencia": "BSD-2-Clause-Patent",
+   "archivos": [
+    "_internal/av.libs/libvmaf-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/libvmaf-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "dav1d",
+   "version": "1.5.4",
+   "licencia": "BSD-2-Clause",
+   "archivos": [
+    "_internal/av.libs/libdav1d-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/dav1d-COPYING.txt"
+   ]
+  },
+  {
+   "nombre": "SVT-AV1",
+   "version": "4.3.0",
+   "licencia": "BSD-3-Clause-Clear y licencia de patentes AOM",
+   "archivos": [
+    "_internal/av.libs/libSvtAv1Enc-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/SVT-AV1-LICENSE.md",
+    "LICENCIAS/codecs/SVT-AV1-PATENTS.md"
+   ]
+  },
+  {
+   "nombre": "Intel VPL",
+   "version": "2.17.0",
+   "licencia": "MIT",
+   "archivos": [
+    "_internal/av.libs/libvpl-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/codecs/libvpl-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "GNU libiconv",
+   "version": "1.19",
+   "licencia": "LGPL-2.1-or-later",
+   "archivos": [
+    "_internal/av.libs/libiconv-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/FFmpeg/COPYING.LGPLv2.1.txt",
+    "LICENCIAS/FUENTES.md"
+   ],
+   "pendiente": "falta reunir las fuentes de la compilación exacta de MSYS2."
+  },
+  {
+   "nombre": "Bibliotecas de GCC y MinGW-w64, con zlib",
+   "version": "16.2.0",
+   "licencia": "GPL-3.0-or-later con GCC-exception-3.1; MIT y BSD; Zlib",
+   "archivos": [
+    "_internal/av.libs/libgcc_s_seh-*.dll",
+    "_internal/av.libs/libstdc++-*.dll",
+    "_internal/av.libs/libwinpthread-*.dll",
+    "_internal/av.libs/zlib1-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/MinGW/GCC-COPYING.RUNTIME.txt",
+    "LICENCIAS/GPL-3.0.txt",
+    "LICENCIAS/MinGW/winpthreads-COPYING.txt",
+    "LICENCIAS/MinGW/MinGW-w64-runtime.txt",
+    "LICENCIAS/MinGW/zlib-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "CTranslate2, con Intel oneMKL, oneDNN y el runtime de CUDA incorporados",
+   "version": "4.9.5",
+   "licencia": "MIT; Intel Simplified Software License; Apache-2.0; CUDA EULA",
+   "archivos": [
+    "_internal/ctranslate2/ctranslate2.dll",
+    "_internal/ctranslate2/_ext.*.pyd"
+   ],
+   "avisos": [
+    "LICENCIAS/CTranslate2.txt",
+    "LICENCIAS/Intel/oneMKL-LICENSE.txt",
+    "LICENCIAS/nvidia-cublas-cu12/License.txt",
+    "LICENCIAS/CTranslate2/oneDNN-LICENSE.txt",
+    "LICENCIAS/CTranslate2/oneDNN-THIRD-PARTY-PROGRAMS.txt",
+    "LICENCIAS/CTranslate2/spdlog-LICENSE.txt",
+    "LICENCIAS/CTranslate2/cpu_features-LICENSE.txt",
+    "LICENCIAS/CTranslate2/CCCL-Thrust-LICENSE.txt",
+    "LICENCIAS/CTranslate2/CUTLASS-LICENSE.txt",
+    "LICENCIAS/CTranslate2/avx_mathfun.txt",
+    "LICENCIAS/CTranslate2/BS_thread_pool.txt"
+   ]
+  },
+  {
+   "nombre": "Intel OpenMP",
+   "version": "2025.3.0",
+   "licencia": "términos de Intel",
+   "archivos": [
+    "_internal/ctranslate2/libiomp5md.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/Intel/OpenMP-LICENSE.txt",
+    "LICENCIAS/Intel/OpenMP-third-party-programs.txt"
+   ]
+  },
+  {
+   "nombre": "NVIDIA cuDNN",
+   "version": "9.10.2.21",
+   "licencia": "NVIDIA SDK License y suplemento cuDNN",
+   "archivos": [
+    "_internal/ctranslate2/cudnn64_9.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/NVIDIA/cuDNN-9.10.2.21-License.txt"
+   ],
+   "pendiente": "la licencia del paquete nombra cudnn64_7.dll; el suplemento web, todas las DLL de ejecución. No se usa: se propone retirarla."
+  },
+  {
+   "nombre": "NVIDIA cuBLAS y cuBLASLt",
+   "version": "12.9.2.10",
+   "licencia": "CUDA EULA",
+   "archivos": [
+    "_internal/nvidia/cublas/bin/cublas64_12.dll",
+    "_internal/nvidia/cublas/bin/cublasLt64_12.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/nvidia-cublas-cu12/License.txt"
+   ],
+   "pendiente": "para entregar a terceros hacen falta condiciones coherentes con el CUDA EULA."
+  },
+  {
+   "nombre": "ONNX Runtime",
+   "version": "1.32.0",
+   "licencia": "MIT",
+   "archivos": [
+    "_internal/onnxruntime/capi/*"
+   ],
+   "avisos": [
+    "LICENCIAS/onnxruntime/onnxruntime/LICENSE",
+    "LICENCIAS/onnxruntime/onnxruntime/ThirdPartyNotices.txt"
+   ]
+  },
+  {
+   "nombre": "NumPy, con OpenBLAS",
+   "version": "2.5.5",
+   "licencia": "BSD-3-Clause y las incluidas",
+   "archivos": [
+    "_internal/numpy/*.pyd",
+    "_internal/numpy.libs/libscipy_openblas64_-*.dll"
+   ],
+   "avisos": [
+    "LICENCIAS/numpy/LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "PyYAML, con libyaml",
+   "version": "6.0.5",
+   "licencia": "MIT",
+   "archivos": [
+    "_internal/yaml/*.pyd"
+   ],
+   "avisos": [
+    "LICENCIAS/PyYAML/LICENSE",
+    "LICENCIAS/libyaml-LICENSE.txt"
+   ]
+  },
+  {
+   "nombre": "tokenizers, con bibliotecas de Rust",
+   "version": "0.23.3",
+   "licencia": "Apache-2.0 y las de cada biblioteca",
+   "archivos": [
+    "_internal/tokenizers/tokenizers.pyd"
+   ],
+   "avisos": [
+    "LICENCIAS/tokenizers.txt",
+    "LICENCIAS/Rust/tokenizers.txt"
+   ]
+  },
+  {
+   "nombre": "hf-xet, con bibliotecas de Rust",
+   "version": "1.8.2",
+   "licencia": "Apache-2.0 y las de cada biblioteca; dos con MPL-2.0",
+   "archivos": [
+    "_internal/hf_xet/hf_xet.pyd"
+   ],
+   "avisos": [
+    "LICENCIAS/hf-xet/LICENSE",
+    "LICENCIAS/Rust/hf_xet.txt"
+   ]
+  },
+  {
+   "nombre": "faster-whisper y Silero VAD",
+   "version": "1.2.1 / 6",
+   "licencia": "MIT",
+   "archivos": [
+    "_internal/faster_whisper/assets/silero_vad_v6.onnx"
+   ],
+   "avisos": [
+    "LICENCIAS/faster-whisper/LICENSE",
+    "LICENCIAS/silero-vad.txt"
+   ]
+  },
+  {
+   "nombre": "Modelo Whisper Medium convertido",
+   "version": "Systran 08e178d",
+   "licencia": "MIT; la ficha de OpenAI en Hugging Face indica Apache-2.0",
+   "archivos": [
+    "_internal/models/faster-whisper-medium/model.bin"
+   ],
+   "avisos": [
+    "LICENCIAS/openai-whisper.txt",
+    "LICENCIAS/Apache-2.0.txt"
+   ]
+  }
+ ],
+ "huellas": {
+  "AVISOS_TERCEROS.md": {
+   "sha256": "38a8919a8030b9d63d70c6442281b6fc6bb67bd7bf7a5de5ed3a90aab5619164",
+   "origen": "propio"
+  },
+  "LICENCIAS/Apache-2.0.txt": {
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "origen": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  "LICENCIAS/CTranslate2.txt": {
+   "sha256": "54aa79d9fe3c09e67a16dcd95b9e88676405a6ec174efda31036983cf7672ecb",
+   "origen": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/v4.9.5/LICENSE"
+  },
+  "LICENCIAS/CTranslate2/BS_thread_pool.txt": {
+   "sha256": "8d0d4c0f805fbff19d9d69dfcba79a117dd3365125407eabb93e85144e6989d4",
+   "origen": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/v4.9.5/third_party/BS_thread_pool.hpp (aviso inicial)"
+  },
+  "LICENCIAS/CTranslate2/CCCL-Thrust-LICENSE.txt": {
+   "sha256": "01b767dcd7d36f42efb608076741cf83f154a995e198028cb698aadc3a43b63b",
+   "origen": "https://raw.githubusercontent.com/NVIDIA/cccl/b5fe509fd11a925f90d6495176707cc1184eed9d/LICENSE"
+  },
+  "LICENCIAS/CTranslate2/CUTLASS-LICENSE.txt": {
+   "sha256": "6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233",
+   "origen": "https://raw.githubusercontent.com/NVIDIA/cutlass/bbe579a9e3beb6ea6626d9227ec32d0dae119a49/LICENSE.txt"
+  },
+  "LICENCIAS/CTranslate2/avx_mathfun.txt": {
+   "sha256": "85ad62e479533f41102df2dac25df5b4ce6a086746bac11ae1eca7fa44479cca",
+   "origen": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/v4.9.5/third_party/avx_mathfun.h (aviso inicial)"
+  },
+  "LICENCIAS/CTranslate2/cpu_features-LICENSE.txt": {
+   "sha256": "af272c1b4dd08dd61d43e001d3134119d03ca7a2b057a64f7355fdf27fbea3dd",
+   "origen": "https://raw.githubusercontent.com/google/cpu_features/8a494eb1e158ec2050e5f699a504fbc9b896a43b/LICENSE"
+  },
+  "LICENCIAS/CTranslate2/oneDNN-LICENSE.txt": {
+   "sha256": "9dad27256276bb4fce6725c162ef619b5aa2e8abc8f341a4dab0b870aad55664",
+   "origen": "https://raw.githubusercontent.com/uxlfoundation/oneDNN/v3.5.3/LICENSE"
+  },
+  "LICENCIAS/CTranslate2/oneDNN-THIRD-PARTY-PROGRAMS.txt": {
+   "sha256": "07c6ee4e5e0a85f562ac8bb05a6e0fa2bfea3f2b312b36ffc5e3080da600bc28",
+   "origen": "https://raw.githubusercontent.com/uxlfoundation/oneDNN/v3.5.3/THIRD-PARTY-PROGRAMS"
+  },
+  "LICENCIAS/CTranslate2/spdlog-LICENSE.txt": {
+   "sha256": "334d9489bed5e2c83623466b81621e6a3883a8a87de8b4751d6faa2b57b5444f",
+   "origen": "https://raw.githubusercontent.com/gabime/spdlog/27cb4c76708608465c413f6d0e6b8d99a4d84302/LICENSE"
+  },
+  "LICENCIAS/FFmpeg/COPYING.GPLv3.txt": {
+   "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+   "origen": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n8.1.3/COPYING.GPLv3"
+  },
+  "LICENCIAS/FFmpeg/COPYING.LGPLv2.1.txt": {
+   "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+   "origen": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n8.1.3/COPYING.LGPLv2.1"
+  },
+  "LICENCIAS/FFmpeg/COPYING.LGPLv3.txt": {
+   "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+   "origen": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n8.1.3/COPYING.LGPLv3"
+  },
+  "LICENCIAS/FFmpeg/LICENSE.md": {
+   "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af",
+   "origen": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n8.1.3/LICENSE.md"
+  },
+  "LICENCIAS/FFmpeg/pyav-ffmpeg-8.1.3-1.patch.txt": {
+   "sha256": "c6fff328c0c64ea5a3cb4b9bf44299553cb5897ab7bc5e22b4e16902c191d492",
+   "origen": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/8.1.3-1/patches/ffmpeg.patch"
+  },
+  "LICENCIAS/FUENTES.md": {
+   "sha256": "45819b79aa8cd5ae5e722e4e33d340785384795df40da2c746c3cc32867065bf",
+   "origen": "propio"
+  },
+  "LICENCIAS/GPL-2.0.txt": {
+   "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+   "origen": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt"
+  },
+  "LICENCIAS/GPL-3.0.txt": {
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "origen": "https://www.gnu.org/licenses/gpl-3.0.txt"
+  },
+  "LICENCIAS/Intel/OpenMP-LICENSE.txt": {
+   "sha256": "cf98d2d1c2f0ad468374113478e3d63e3ad5bd5f1f61d6c36fcd763bbbd654e9",
+   "origen": "https://pypi.org/project/intel-openmp/2025.3.0/ (LICENSE.txt de la rueda)"
+  },
+  "LICENCIAS/Intel/OpenMP-third-party-programs.txt": {
+   "sha256": "279308260bf2960d1c17174706852abe9e678480e5d5fb59bde5713661c937d5",
+   "origen": "https://pypi.org/project/intel-openmp/2025.3.0/ (third-party-programs.txt de la rueda)"
+  },
+  "LICENCIAS/Intel/oneMKL-LICENSE.txt": {
+   "sha256": "7721633d0ddff43fae25ebfd405f8166a0ce730cbcec44f2f3ad9d5eb8ac9a6f",
+   "origen": "https://pypi.org/project/mkl-static/2025.3.0/ (LICENSE.txt de la rueda)"
+  },
+  "LICENCIAS/LGPL-3.0.txt": {
+   "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+   "origen": "https://www.gnu.org/licenses/lgpl-3.0.txt"
+  },
+  "LICENCIAS/MinGW/GCC-COPYING.RUNTIME.txt": {
+   "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+   "origen": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-16.2.0/COPYING.RUNTIME"
+  },
+  "LICENCIAS/MinGW/MinGW-w64-runtime.txt": {
+   "sha256": "e9b2dc02451ea29092a1f25fa0f3c07207ed421f1807dffb0c4e6dce69dee7bd",
+   "origen": "https://raw.githubusercontent.com/mingw-w64/mingw-w64/v13.0.0/COPYING.MinGW-w64-runtime/COPYING.MinGW-w64-runtime.txt"
+  },
+  "LICENCIAS/MinGW/winpthreads-COPYING.txt": {
+   "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177",
+   "origen": "https://raw.githubusercontent.com/mingw-w64/mingw-w64/v13.0.0/mingw-w64-libraries/winpthreads/COPYING"
+  },
+  "LICENCIAS/MinGW/zlib-LICENSE.txt": {
+   "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+   "origen": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE"
+  },
+  "LICENCIAS/NVIDIA/cuDNN-9.10.2.21-License.txt": {
+   "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2",
+   "origen": "https://pypi.org/project/nvidia-cudnn-cu12/9.10.2.21/ (License.txt de la rueda)"
+  },
+  "LICENCIAS/PyYAML/LICENSE": {
+   "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+   "origen": "rueda de PyPI PyYAML, versión de requirements*.txt"
+  },
+  "LICENCIAS/Python.txt": {
+   "sha256": "939d8e9fa591cbaff0d51e777edb4c1002045d2600ce43a1ae28530cecfc5b88",
+   "origen": "LICENSE.txt de la instalación oficial de Python 3.14.3 para Windows"
+  },
+  "LICENCIAS/Python/OpenSSL-LICENSE.txt": {
+   "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+   "origen": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.18/LICENSE.txt"
+  },
+  "LICENCIAS/Python/Tcl-license.terms.txt": {
+   "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+   "origen": "https://raw.githubusercontent.com/tcltk/tcl/core-8-6-15/license.terms"
+  },
+  "LICENCIAS/Python/Tk-license.terms.txt": {
+   "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
+   "origen": "https://raw.githubusercontent.com/tcltk/tk/core-8-6-15/license.terms"
+  },
+  "LICENCIAS/Python/libffi-LICENSE.txt": {
+   "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388",
+   "origen": "https://raw.githubusercontent.com/libffi/libffi/v3.4.4/LICENSE"
+  },
+  "LICENCIAS/Python/software-incorporado.rst": {
+   "sha256": "c695d550b135e53e38807e76496d1db17d22c40e461d1f3f354c86188d3305dd",
+   "origen": "https://raw.githubusercontent.com/python/cpython/v3.14.3/Doc/license.rst"
+  },
+  "LICENCIAS/Python/xz-COPYING.txt": {
+   "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c",
+   "origen": "https://raw.githubusercontent.com/tukaani-project/xz/v5.2.5/COPYING"
+  },
+  "LICENCIAS/Python/zlib-ng-LICENSE.md": {
+   "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+   "origen": "https://raw.githubusercontent.com/zlib-ng/zlib-ng/2.2.4/LICENSE.md"
+  },
+  "LICENCIAS/Rust/hf_xet.txt": {
+   "sha256": "7f4445cf2a192d6c7f33b68a7777e6b92654331d0bbcdbfccaac0d53c799d8c3",
+   "origen": "https://static.crates.io (archivos .crate de cada versión del SBOM de hf-xet 1.8.2)"
+  },
+  "LICENCIAS/Rust/tokenizers.txt": {
+   "sha256": "08f5a9197a6490670f1e6d55941f472869f0b130a2b2e9a86cdbffc0244376e6",
+   "origen": "https://static.crates.io (archivos .crate de cada versión del SBOM de tokenizers 0.23.3)"
+  },
+  "LICENCIAS/anyio/LICENSE": {
+   "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+   "origen": "rueda de PyPI anyio, versión de requirements*.txt"
+  },
+  "LICENCIAS/av/LICENSE.txt": {
+   "sha256": "76af0461ffb92e19f1c14449e95557d83a2dfaa1baf202d49e5f1d8746c0da19",
+   "origen": "rueda de PyPI av, versión de requirements*.txt"
+  },
+  "LICENCIAS/click/LICENSE.txt": {
+   "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+   "origen": "rueda de PyPI click, versión de requirements*.txt"
+  },
+  "LICENCIAS/codecs/AMF-LICENSE.txt": {
+   "sha256": "eb856e5f25dda1a6f79012c6f4e77800ccce934e7d549416b930b4eed0a8c0ea",
+   "origen": "https://raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/AMF/v1.5.3/LICENSE.txt"
+  },
+  "LICENCIAS/codecs/SVT-AV1-LICENSE.md": {
+   "sha256": "0acc2fcb27472bdc9aaf8b71f37055bbdac4f54671b7d922f241bd7fcd0dd3e6",
+   "origen": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/raw/v4.3.0/LICENSE.md"
+  },
+  "LICENCIAS/codecs/SVT-AV1-PATENTS.md": {
+   "sha256": "20678ab10402659106dc4c147c97b2a6e94b5c0695415e15a8f195ebc3547922",
+   "origen": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/raw/v4.3.0/PATENTS.md"
+  },
+  "LICENCIAS/codecs/dav1d-COPYING.txt": {
+   "sha256": "dd92c3c2247c5651606fc23a5e2d6a1ebc5ace9a3e49cbde0e12f05ad1cb1ee5",
+   "origen": "https://raw.githubusercontent.com/videolan/dav1d/1.5.4/COPYING"
+  },
+  "LICENCIAS/codecs/libvmaf-LICENSE.txt": {
+   "sha256": "3c3c46dc802081e128b0f78aa9b73ea5e1240776a83717403dd40f80888ac495",
+   "origen": "https://raw.githubusercontent.com/Netflix/vmaf/v3.2.1/LICENSE"
+  },
+  "LICENCIAS/codecs/libvpl-LICENSE.txt": {
+   "sha256": "bf1cfac2e2792b6e1e995ce103d70796aecaf2ec7e4c5fe5474f7acec7b4a677",
+   "origen": "https://raw.githubusercontent.com/intel/libvpl/v2.17.0/LICENSE"
+  },
+  "LICENCIAS/codecs/libvpx-LICENSE.txt": {
+   "sha256": "8267348d5af1262c11d1a08de2f5afc77457755f1ac658627dd9acf71011d615",
+   "origen": "https://raw.githubusercontent.com/webmproject/libvpx/v1.17.0/LICENSE"
+  },
+  "LICENCIAS/codecs/libvpx-PATENTS.txt": {
+   "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c",
+   "origen": "https://raw.githubusercontent.com/webmproject/libvpx/v1.17.0/PATENTS"
+  },
+  "LICENCIAS/codecs/libwebp-COPYING.txt": {
+   "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+   "origen": "https://raw.githubusercontent.com/webmproject/libwebp/v1.6.0/COPYING"
+  },
+  "LICENCIAS/codecs/libwebp-PATENTS.txt": {
+   "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c",
+   "origen": "https://raw.githubusercontent.com/webmproject/libwebp/v1.6.0/PATENTS"
+  },
+  "LICENCIAS/codecs/nv-codec-headers.txt": {
+   "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97",
+   "origen": "https://raw.githubusercontent.com/FFmpeg/nv-codec-headers/n13.0.19.1/include/ffnvcodec/nvEncodeAPI.h (aviso inicial)"
+  },
+  "LICENCIAS/codecs/opus-COPYING.txt": {
+   "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+   "origen": "https://raw.githubusercontent.com/xiph/opus/v1.6.1/COPYING"
+  },
+  "LICENCIAS/codecs/x264-COPYING.txt": {
+   "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
+   "origen": "https://raw.githubusercontent.com/mirror/x264/b35605ace3ddf7c1a5d67a2eb553f034aef41d55/COPYING"
+  },
+  "LICENCIAS/codecs/x265-COPYING.txt": {
+   "sha256": "d8afb1bcc7a2cfc603683b168d6987ef0a48e59e0da3693bf55c5d33b67e2b49",
+   "origen": "https://raw.githubusercontent.com/Multicorewareinc/x265/4.3/COPYING"
+  },
+  "LICENCIAS/colorama/LICENSE.txt": {
+   "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318",
+   "origen": "rueda de PyPI colorama, versión de requirements*.txt"
+  },
+  "LICENCIAS/faster-whisper/LICENSE": {
+   "sha256": "af6798135e729f8aa6c853936d037dfdea449734d26b8ea6a89805fca758c0d5",
+   "origen": "rueda de PyPI faster-whisper, versión de requirements*.txt"
+  },
+  "LICENCIAS/filelock/LICENSE": {
+   "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48",
+   "origen": "rueda de PyPI filelock, versión de requirements*.txt"
+  },
+  "LICENCIAS/flatbuffers/LICENSE": {
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "origen": "rueda de PyPI flatbuffers, versión de requirements*.txt"
+  },
+  "LICENCIAS/fsspec/LICENSE": {
+   "sha256": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94",
+   "origen": "rueda de PyPI fsspec, versión de requirements*.txt"
+  },
+  "LICENCIAS/h11/LICENSE.txt": {
+   "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+   "origen": "rueda de PyPI h11, versión de requirements*.txt"
+  },
+  "LICENCIAS/hf-xet/LICENSE": {
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "origen": "rueda de PyPI hf-xet, versión de requirements*.txt"
+  },
+  "LICENCIAS/httpcore2/LICENSE.md": {
+   "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9",
+   "origen": "rueda de PyPI httpcore2, versión de requirements*.txt"
+  },
+  "LICENCIAS/httpx2/LICENSE.md": {
+   "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30",
+   "origen": "rueda de PyPI httpx2, versión de requirements*.txt"
+  },
+  "LICENCIAS/huggingface_hub/LICENSE": {
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "origen": "rueda de PyPI huggingface_hub, versión de requirements*.txt"
+  },
+  "LICENCIAS/idna/LICENSE.md": {
+   "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+   "origen": "rueda de PyPI idna, versión de requirements*.txt"
+  },
+  "LICENCIAS/libyaml-LICENSE.txt": {
+   "sha256": "c40112449f254b9753045925248313e9270efa36d226b22d82d4cc6c43c57f29",
+   "origen": "https://raw.githubusercontent.com/yaml/libyaml/0.2.5/License"
+  },
+  "LICENCIAS/numpy/LICENSE.txt": {
+   "sha256": "dc97d59562c75c04557f1e9a68f3eae326699eb119d569cd4ed6a4eafe5f9abb",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/include/numpy/libdivide/LICENSE.txt": {
+   "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/include/numpy/random/LICENSE.txt": {
+   "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/src/common/pythoncapi-compat/COPYING": {
+   "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/src/highway/LICENSE": {
+   "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/src/multiarray/dragon4_LICENSE.txt": {
+   "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md": {
+   "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/_core/src/umath/svml/LICENSE": {
+   "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/fft/pocketfft/LICENSE.md": {
+   "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/linalg/lapack_lite/LICENSE.txt": {
+   "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/ma/LICENSE": {
+   "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/LICENSE.md": {
+   "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/distributions/LICENSE.md": {
+   "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/mt19937/LICENSE.md": {
+   "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/pcg64/LICENSE.md": {
+   "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/philox/LICENSE.md": {
+   "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/sfc64/LICENSE.md": {
+   "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/numpy/numpy/random/src/splitmix64/LICENSE.md": {
+   "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+   "origen": "rueda de PyPI numpy, versión de requirements*.txt"
+  },
+  "LICENCIAS/nvidia-cublas-cu12/License.txt": {
+   "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+   "origen": "rueda de PyPI nvidia-cublas-cu12, versión de requirements*.txt"
+  },
+  "LICENCIAS/onnxruntime/onnxruntime/LICENSE": {
+   "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+   "origen": "rueda de PyPI onnxruntime, versión de requirements*.txt"
+  },
+  "LICENCIAS/onnxruntime/onnxruntime/ThirdPartyNotices.txt": {
+   "sha256": "d8696258afcf9df7827a5e01d6b6d55ee9b461b4e82020f5f48242deb9cc2270",
+   "origen": "rueda de PyPI onnxruntime, versión de requirements*.txt"
+  },
+  "LICENCIAS/openai-whisper.txt": {
+   "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+   "origen": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE"
+  },
+  "LICENCIAS/packaging/LICENSE": {
+   "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+   "origen": "rueda de PyPI packaging, versión de requirements*.txt"
+  },
+  "LICENCIAS/packaging/LICENSE.APACHE": {
+   "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+   "origen": "rueda de PyPI packaging, versión de requirements*.txt"
+  },
+  "LICENCIAS/packaging/LICENSE.BSD": {
+   "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+   "origen": "rueda de PyPI packaging, versión de requirements*.txt"
+  },
+  "LICENCIAS/protobuf/LICENSE": {
+   "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+   "origen": "rueda de PyPI protobuf, versión de requirements*.txt"
+  },
+  "LICENCIAS/pyinstaller/COPYING.txt": {
+   "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+   "origen": "rueda de PyPI pyinstaller, versión de requirements*.txt"
+  },
+  "LICENCIAS/silero-vad.txt": {
+   "sha256": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b",
+   "origen": "https://raw.githubusercontent.com/snakers4/silero-vad/v6.0/LICENSE"
+  },
+  "LICENCIAS/tokenizers.txt": {
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "origen": "https://github.com/huggingface/tokenizers (LICENSE)"
+  },
+  "LICENCIAS/tqdm/LICENCE": {
+   "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de",
+   "origen": "rueda de PyPI tqdm, versión de requirements*.txt"
+  },
+  "LICENCIAS/truststore/LICENSE": {
+   "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca",
+   "origen": "rueda de PyPI truststore, versión de requirements*.txt"
+  },
+  "LICENCIAS/typing_extensions/LICENSE": {
+   "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+   "origen": "rueda de PyPI typing_extensions, versión de requirements*.txt"
+  }
+ }
+}

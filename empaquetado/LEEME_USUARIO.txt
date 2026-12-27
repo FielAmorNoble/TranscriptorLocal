@@ -1,0 +1,68 @@
+TRANSCRIPTOR LOCAL
+
+Convierte audio y video en texto en este equipo, sin subir tus archivos.
+
+CÓMO USARLO
+1. Copia la carpeta TranscriptorLocal completa. El programa no funciona
+   si copias solo TranscriptorLocal.exe.
+2. Abre TranscriptorLocal.exe con doble clic.
+3. Pulsa "Elegir archivo..." y selecciona el audio o video.
+4. Confirma la carpeta de "Guardar en" y pulsa "Transcribir".
+5. Al terminar, pulsa "Abrir texto" o "Abrir carpeta".
+
+La ventana indica en cada momento qué está haciendo. Mientras prepara el audio
+la barra se mueve sin porcentaje. Después muestra un avance estimado, que solo
+llega al 100 % cuando los archivos están guardados.
+
+Puedes cancelar en cualquier momento antes de que empiece el guardado, que dura
+un instante. El botón "Ayuda" o la tecla F1 muestran un resumen de esta guía.
+
+RESULTADOS
+Se guardan en la carpeta Transcripciones de tu usuario
+(C:\Users\tu-usuario\Transcripciones), salvo que elijas otra.
+Si eliges una carpeta de OneDrive, ese servicio puede subirlos a la nube.
+- .txt: solo el texto.
+- .md: el texto con marcas de tiempo.
+- .srt: subtítulos para reproducir con el video.
+Nunca se reemplazan archivos que ya existan: se añade un número al nombre.
+
+No abras MotorTranscripcion.exe: es el motor interno que usa la ventana.
+
+REQUISITOS
+- Windows x64. Probado solo en Windows 11.
+- Unos 3 GB libres en disco y 2 GB de memoria disponible.
+- No necesita internet, Python ni otros programas.
+
+QUÉ PROCESAMIENTO ELEGIR
+- Automático (recomendado): usa la tarjeta NVIDIA si es compatible y, si no,
+  el procesador. Si la tarjeta falla a mitad, avisa y empieza de nuevo con
+  el procesador, una sola vez.
+- CPU: usa siempre el procesador. Es más lento.
+- GPU NVIDIA: usa solo la tarjeta. Si no puede, explica el motivo y te
+  pregunta si quieres reintentar con el procesador.
+Para la tarjeta NVIDIA basta con tener su controlador instalado.
+
+SI ALGO FALLA
+Si un mensaje no cabe, "Ver detalles" lo muestra completo y permite copiarlo.
+Si avisa de archivos incompletos, ahí están sus rutas. Revísalos antes de
+borrarlos: el programa no los elimina por su cuenta.
+
+La ventana explica qué ocurrió, marca el campo que conviene corregir y conserva
+las demás opciones para volver a intentarlo. Si pides ayuda, abre "Ayuda" y
+pulsa "Copiar diagnóstico": copia un registro con fechas, códigos y
+dispositivo, sin nombres de archivos, rutas ni texto transcrito.
+
+AL ABRIR POR PRIMERA VEZ
+Esta versión de prueba no está firmada. Windows puede reaccionar así:
+- Aviso de SmartScreen: es una advertencia sobre un programa poco conocido.
+- Bloqueo de Control inteligente de aplicaciones (Smart App Control). Puede
+  impedir que se abra el programa, o dejar abrir la ventana y bloquear el motor
+  al pulsar Transcribir. En ese caso verás "Windows bloqueó el motor de
+  transcripción". No desactives esa protección por este programa: pide una
+  versión autorizada al responsable de la aplicación.
+El primer inicio puede tardar mientras el antivirus revisa los archivos.
+
+Revisa nombres propios y términos técnicos. Las voces no se identifican.
+Licencias de terceros: AVISOS_TERCEROS.md y la carpeta LICENCIAS.
+Conserva ambos junto al programa. Antes de dar una copia a otra persona,
+lee el aviso inicial de AVISOS_TERCEROS.md.

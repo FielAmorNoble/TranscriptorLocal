@@ -1,0 +1,44 @@
+# Entorno, modelo y cachés locales
+/.venv/
+/models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+
+# Datos privados y resultados de prueba
+/.local-tests/
+/Transcripciones/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.srt
+*_transcripcion*.txt
+*_transcripcion*.md
+*.log
+
+# Historial de desarrollo local
+/prompts/
+/docs/validacion/
+/PLAN_IMPLEMENTACION.md
+/PRUEBAS_LOCALES.md
+
+# Compilación
+/.venv-build/
+/build/
+/dist/
+*.exe
+*.dll
+*.pyd
+*.onnx
+*.bin
+*.zip
